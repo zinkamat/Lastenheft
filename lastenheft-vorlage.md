@@ -40,6 +40,8 @@ Ausfüllhinweise:
 
 ## 4. Stack und Technik
 
+<Im Chat-Dialog klären. Im fertigen Lastenheft muss hier alles konkret stehen, sonst fragt Claude Code beim Start erneut nach.>
+
 | Punkt | Vorgabe |
 |---|---|
 | Sprache(n) | <z. B. Python, TypeScript – oder "Vorschlag gewünscht"> |
