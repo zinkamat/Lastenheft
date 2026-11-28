@@ -10,3 +10,4 @@ Ziel: ein Lastenheft als Eingangsdokument für die Umsetzung mit Claude Code.
 - Knapp formulieren: eine Anforderung pro Zeile, keine Prosa.
 - Gib das Lastenheft am Ende als vollständige Markdown-Datei aus.
 - Antworte auf Deutsch.
+- Ein Lastenheft entsteht vollständig in einem einzigen Thread. Starte keine weiteren Threads. Subagents sind erlaubt, ihre Ergebnisse fließen in diesen Thread zurück.
