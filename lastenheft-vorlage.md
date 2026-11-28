@@ -118,3 +118,11 @@ Regeln: <übergreifende Regeln für diesen Bereich, falls nötig>
 ## 14. Quellen (optional)
 
 - <Links zu Dokumentation, Quellcode, Vorbildern>
+
+## 15. Änderungen
+
+<Wird während der Umsetzung gepflegt. Jede Änderung am Lastenheft erhöht die Version im Kopf und bekommt hier eine Zeile.>
+
+| Version | Datum | Paket | Änderung | Grund |
+|---|---|---|---|---|
+| 1 | <TT.MM.JJJJ> | – | Erstfassung | – |
